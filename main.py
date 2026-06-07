@@ -56,32 +56,36 @@ results.append(
      ))
 )
 
-print("=" * 60)
-print("OPTIMASI RUTE PENERBANGAN INDONESIA")
-print(f"{start} -> {goal}")
-print("=" * 60)
+print("=" * 60, flush=True)
+print("OPTIMASI RUTE PENERBANGAN INDONESIA", flush=True)
+print(f"{start} -> {goal}", flush=True)
+print("=" * 60, flush=True)
 
 for name, path, cost, nodes, t in results:
 
-    print()
+    print(flush=True)
 
-    print(name)
+    print(name, flush=True)
 
     print(
         "Rute       :",
-        " -> ".join(path)
+        " -> ".join(path),
+        flush=True
     )
 
     print(
-        f"Jarak      : {cost} km"
+        f"Jarak      : {cost} km",
+        flush=True
     )
 
     print(
-        f"Node Visit : {nodes}"
+        f"Node Visit : {nodes}",
+        flush=True
     )
 
     print(
-        f"Waktu      : {t:.8f} detik"
+        f"Waktu      : {t:.8f} detik",
+        flush=True
     )
 
 from visualisasi import *

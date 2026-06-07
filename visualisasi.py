@@ -47,8 +47,7 @@ def visualize_graph(graph):
         dpi=300,
         bbox_inches="tight"
     )
-
-    plt.show()
+    plt.close()
 
 def plot_nodes():
 
@@ -86,8 +85,7 @@ def plot_nodes():
         dpi=300,
         bbox_inches="tight"
     )
-
-    plt.show()
+    plt.close()
 
 def plot_execution_time():
 
@@ -125,5 +123,4 @@ def plot_execution_time():
         dpi=300,
         bbox_inches="tight"
     )
-
-    plt.show()
+    plt.close()
